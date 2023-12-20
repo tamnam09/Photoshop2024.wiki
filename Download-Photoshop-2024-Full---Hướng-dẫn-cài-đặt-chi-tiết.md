@@ -14,8 +14,8 @@ Nhiều phần mở rộng hình ảnh
 Xoay và mở rộng
 Tạo mẫu
 ## Yêu cầu hệ thống
-Microsoft Windows 10 phiên bản 2004 trở lên, Windows 11 (phiên bản 21H2); bản 64-bit
-Windows 7, Windows 8.1 không dùng được
+* Microsoft Windows 10 phiên bản 2004 trở lên, Windows 11 (phiên bản 21H2); bản 64-bit
+* Windows 7, Windows 8.1 không dùng được
 ## Download Adobe Photoshop 2024 v25.0.0.37 Full- PreActivated – Có Generative Fill
 Kích thước: 4.2 GB
 
@@ -23,7 +23,7 @@ Link tải Google drive: [DOWNLOAD](https://linkvip.io/v/ZEfbMU401136)  (nếu k
 
 Link tải Google drive (dự phòng): [DOWNLOAD](https://web1s.co/nf0GRdaAth)   (Nếu không tải được, [Xem ngay cách tải](https://iphanmem.top/huong-dan-lay-ma-tai-file/))
 
-Pass giải nén: isangtao.com
+Pass giải nén: **isangtao.com**
 ## Hướng dẫn cài đặt bản 
 Nên tắt phần mềm virus và tắt [Windows defender](https://isangtao.com/cach-tat-windows-defender-tren-windows-10-win-11-de-nhat/) đi
 Giải nén file tải về với mật khẩu isangtao.com, ra như hình dưới
